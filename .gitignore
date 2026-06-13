@@ -1,0 +1,44 @@
+# Local secrets
+.env
+.env.*
+*.key
+
+# Generated output
+output/
+dist/
+github_upload/
+*.zip
+*.rar
+
+# Downloaded model/tool binaries
+models/
+tools/
+
+# Local voiceover drops
+voiceovers/**/*.mp3
+voiceovers/**/*.wav
+voiceovers/**/*.m4a
+voiceovers/**/*.aac
+voiceovers/**/*.flac
+voiceovers/**/*.ogg
+
+# Downloaded/third-party visual assets
+assets/photos/**/*.jpg
+assets/photos/**/*.jpeg
+assets/photos/**/*.png
+assets/photos/**/*.webp
+assets/editorial_visuals/**/*.jpg
+assets/editorial_visuals/**/*.jpeg
+assets/editorial_visuals/**/*.png
+assets/editorial_visuals/**/*.webp
+
+# Python/cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
